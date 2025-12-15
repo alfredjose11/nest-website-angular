@@ -1,0 +1,20 @@
+  body {
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center center;
+            background-color: #f0f0f0;
+        }
+        .simple-footer {
+            background-color: #030c5e;
+            border-top: 1px solid #111968;
+        }
+        .logo-placeholder {
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+        }
+            .policy-link {
+                margin-right: 0 !important;
+                margin-bottom: 0.5rem;
+                display: block !important;
+            }
